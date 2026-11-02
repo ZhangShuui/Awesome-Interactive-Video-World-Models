@@ -89,6 +89,40 @@ Venue labels show `arXiv YYMM` when a paper has no published venue recorded yet.
 ---
 
 <!-- BEGIN:LIST -->
+* **`L3G-World`**, Real-Time Infinite World Generation with Latent 3D Gaussian Memory. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.40614)] · 🌍`systems` ⚡`realtime` 🧠`memory`
+* Fight World Model: Customizable Combat through Visual Interaction Proxies. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.40607)] · 🧠`memory`
+* **`Wizard`**, Manipulate Any World in Real Time via Agentic Control. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.40339)] · ⚡`realtime`
+* **`GROME`**, GROunding Factorized MEmory into Video World Models. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.39812)] · 🧠`memory`
+* **`WorldProbe`**, When Video World Models Fall Apart under Long-Horizon Spatial Exploration. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.39721)] · 🧠`memory`
+* **`AB-Attention`**, Accurate Block Attention for Accelerating Video Diffusion Transformers. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.39663)] · ⚡`realtime`
+* **`FutureWorld`**, A Plug-and-Play Causal Next-State Predictor for Interactive Video World Exploration. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.39619)] · 🌍`systems`
+* We’re announcing Genie 4, our new world model for real-time interactive simulation. **`Google DeepMind (blog.google)`** [[Blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/)] · 📰`reports`
+* Hierarchical Diffusion for Camera-controlled Autoregressive Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.37983)] · 🌍`systems`
+* **`ReferStream`**, Interactive Subject Injection for Streaming Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.37566)] · ⚡`realtime`
+* **`GameVerse`**, A Minute-Scale Gameplay Dataset for Long-Horizon Interactive World Modeling. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.37257)] · 🧠`memory` 🗂️`datasets`
+* A First-Step Bias Restores Lost Diversity in Diffusion Model Distillation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.37110)] · ⚡`realtime`
+* **`Hy-Nomas`**, Towards Free-form Interactive World Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.36729)] · ⚡`realtime`
+* **`Isekai3D SDG`**, A Platform for Diverse Synthetic Gameplay Visual Data. **`NVIDIA research`** [[Blog](https://research.nvidia.com/publication/2026-10_isekai3d-sdg-platform-diverse-synthetic-gameplay-visual-data)] · 📰`reports`
+* **`BoxWorld`**, Let World Engines Control and Video Generators Render. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.36371)] · ⚡`realtime`
+* **`Triage`**, Skip, Skim, or Refine Attention Tiles in Video Diffusion Transformers. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.35706)] · ⚡`realtime`
+* **`OmniShowcase`**, Omnidirectional Subject-Consistent Video Generation from Multi-View Images. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.35684)] · 🧠`memory`
+* Beyond Distribution Matching: Self-Supervised Representation Forcing for Few-Step Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.35594)] · ⚡`realtime`
+* More Memory, Better Videos? A Controlled Study of Visual Memory in Long-Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.35001)] · 🧠`memory`
+* Video World Models Need Predictable Latents. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.34663)] · 🧠`memory`
+* **`FlockWorld`**, Toward Population-Scale Multi-Agent Video World Models through Artificial Life Simulation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.34564)] · 🕹️`control`
+* Learning the Autoregressive: Direct Score-Difference Estimation with Amortized Future Credit for Video Distillation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.34092)] · ⚡`realtime`
+* **`TrackTok`**, Object-Centric Video Tokenization with Semantically Persistent Tokens. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.33857)] · 🧠`memory`
+* Mix Forcing: Causal Pre-Training via Mixture Attention for Interactive World Models. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.33589)] · 🌍`systems`
+* Distilling Dense Trajectory Teachers For Large-Motion Video World Models. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.33566)] · ⚡`realtime`
+* **`World-in-Context`**, Interactive Video World Modeling with In-Context Conditioning. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.33169)] · ⚡`realtime`
+* **`WorldCast`**, World-Consistent Character Video Generation with Large-Angle Camera Control. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.33135)] · 🕹️`control` 🧠`memory`
+* **`UniWorld`**, A Unified World Model for Real-Time Visual World Simulation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.32381)] · ⚡`realtime`
+* Reading, Writing, Sharing, and Interacting with the World through Video. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.31668)] · 🧠`memory`
+* **`WorldForge V2`**, Eliciting Camera-Trajectory Alignment in Video Diffusion Models. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.31640)] · 🕹️`control`
+* **`AnyGameRenderer`**, Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.31466)] · 🧠`memory` 📊`benchmarks`
+* Direct Forcing: Single-Stage Training with Representation-Space Supervision for Few-Step Autoregressive Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.30861)] · ⚡`realtime`
+* **`PhyEvolve`**, Multi-Agent State-Evolution Planning for Physics-Aware Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.30717)] · 🧠`memory`
+* Latent Space Jam: Layout Guided Video Synthesis. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.30390)] · 🧠`memory`
 * Rethinking Video Autoencoders for Interactive World Models. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.30129)] · ⚡`realtime`
 * **`Attn-Forcing`**, Learning Full-Context Attention Proxies for Streaming Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.30036)] · ⚡`realtime`
 * Looking Ahead: Modeling Future Evolution in Autoregressive Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.29989)] · ⚡`realtime`
@@ -983,9 +1017,21 @@ So this is a second index, not a second list: every paper here that has a date i
 
 * World Models. [[Paper](https://arxiv.org/abs/1803.10122)] [[Website](https://worldmodels.github.io/)] · 🌱`foundations`
 
+#### Decart
+
+* Learning a Spatial Memory Codec for Video World Models. [[Blog](https://research.decart.ai/spatial-memory-codec)] · 📰`reports`
+
 #### DeepMind
 
 * **`Genie`**, Generative Interactive Environments. [[Paper](https://arxiv.org/abs/2402.15391)] [[Blog](https://sites.google.com/view/genie-2024/home)] · 🌱`foundations`
+
+#### Google DeepMind (blog.google)
+
+* We’re announcing Genie 4, our new world model for real-time interactive simulation. [[Blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/)] · 📰`reports`
+
+#### NVIDIA research
+
+* **`Isekai3D SDG`**, A Platform for Diverse Synthetic Gameplay Visual Data. [[Blog](https://research.nvidia.com/publication/2026-10_isekai3d-sdg-platform-diverse-synthetic-gameplay-visual-data)] · 📰`reports`
 
 #### World Labs
 
