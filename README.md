@@ -89,6 +89,37 @@ Venue labels show `arXiv YYMM` when a paper has no published venue recorded yet.
 ---
 
 <!-- BEGIN:LIST -->
+* **`MotionCore`**, A Latent Neural Simulator for Video Generation with Rigid-Body Dynamics. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.08904)] · 🕹️`control`
+* **`InstaGen`**, Group-Shared Importance Sampling for Fast Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.08610)] · ⚡`realtime`
+* **`PlayGen2`**, Learning Real-Time Playable Worlds with Explicit 3D State. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.07867)] · 🌍`systems` ⚡`realtime`
+* Guidance Is a Field, Not a Scalar: Interval-Integrated Classifier-Free Guidance for One-Step Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.07566)] · ⚡`realtime`
+* Training-Free Predictive Spatio-Temporal Token Pruning for Few-Step Autoregressive Video Diffusion. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.07551)] · ⚡`realtime`
+* Householder Motion Embedding: Noise Modulation for Motion-Controllable Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.07294)] · 🕹️`control`
+* **`VA-TDM`**, A Unified View for Improving Few-Step Diffusion Models by Velocity Adversarial Distillation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.06796)] · ⚡`realtime`
+* **`EvoWorld`**, Towards Out-of-Sight World Evolution in Generative Video Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.06748)] · 🧠`memory`
+* **`EmoReward`**, Self-Evolving Reward Calibration for Emotional Video Generation RL. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.06518)] · ⚡`realtime`
+* **`NanoKV`**, High-Ratio KV Cache Compression for Autoregressive Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.06377)] · ⚡`realtime`
+* **`NextGAN`**, Towards Simple and Scalable GAN Training for Image and Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.06270)] · ⚡`realtime`
+* **`DecoupAttn`**, Decoupled Sparse Attention for Training-Free Acceleration of Video Diffusion. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.05917)] · ⚡`realtime`
+* What Remains in Sight? Autoregressive Video Decoding as Representation-Guided Context Rewriting. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.04164)] · 🌍`systems`
+* **`Isekai3D SDG`**, A Platform for Diverse Synthetic Gameplay Visual Data. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.03626)] · ⚡`realtime`
+* **`Disen-Forcing`**, Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.02822)] · 🧠`memory`
+* **`OmniOPD`**, Stable On-Policy Distillation for Joint Audio-Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.02803)] · ⚡`realtime`
+* History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.02782)] · ⚡`realtime` 🧠`memory`
+* **`AgiWorld`**, An Agentic Video World Model for Building Persistent Worlds. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.02341)] · 🧠`memory`
+* **`Learning-to-Memorize`**, Dynamic Context Management for Long-Horizon Autoregressive Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.01858)] · 🧠`memory`
+* When Does Latent Prediction Error Support Physical Surprise Claims in Video World Models?. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.01815)] · 🕹️`control`
+* **`dKV Forcing`**, Separating Generation and Memory Representations through a Differentiable KV Cache. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.01648)] · ⚡`realtime` 🧠`memory`
+* **`GSExplorer`**, Interactive World Generation with a Persistent 3D Gaussian World State. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.01543)] · 🧠`memory`
+* What Helps Denoising Can Hurt Memory: Rethinking History in Long Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.00937)] · 🧠`memory`
+* Wave Forcing: Towards Speed-of-Light Streaming Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.00859)] · ⚡`realtime`
+* **`UniCaMo`**, Unified Camera and Motion Control for Video Diffusion Models. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.00810)] · 🕹️`control`
+* Old Is Not False: Valid-Time Memory for Interactive Video World Models. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.00758)] · 🧠`memory`
+* **`SE-Mem`**, Semantic-Episodic Memory for Scene-Consistent Generative View Synthesis. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.00658)] · 🧠`memory`
+* Seeing the Unseen: Unified Visible--Invisible Motion for Physically Consistent Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.00293)] · 🧠`memory`
+* A Better Critic Matters for Distribution Matching Distillation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.42135)] · ⚡`realtime`
+* Any Forcing: Any-Step Generality and One-Step Stability for Autoregressive Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.42031)] · ⚡`realtime`
+* Optimizing Stochastic Policy Geometry for Few-Step Flow Reinforcement Learning. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.41949)] · ⚡`realtime`
 * **`L3G-World`**, Real-Time Infinite World Generation with Latent 3D Gaussian Memory. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.40614)] · 🌍`systems` ⚡`realtime` 🧠`memory`
 * Fight World Model: Customizable Combat through Visual Interaction Proxies. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.40607)] · 🧠`memory`
 * **`Wizard`**, Manipulate Any World in Real Time via Agentic Control. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.40339)] · ⚡`realtime`
@@ -147,6 +178,7 @@ Venue labels show `arXiv YYMM` when a paper has no published venue recorded yet.
 * Frechet Forcing: Training Long-Horizon Streaming World Models from Short Clips. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.25666)] · 🌍`systems` ⚡`realtime` 🧠`memory`
 * **`FluidGen`**, Physics-Aware Fluid Video Generation via Motion-Guided Post-Training. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.25660)] · 🧠`memory`
 * Clean Forcing: Drift-Resistant Autoregressive Video Diffusion with a Frozen Base. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.25634)] · 🧠`memory`
+* Faithful Where You Look: Anchor-Based Evaluation Hides Text Fabrication in Image-Conditioned Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.00079)] · 📊`benchmarks`
 * **`ViMoLa`**, Discrete Motion Tokens for Language-Guided Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.25595)] · 🕹️`control`
 * **`GeoART`**, Geometry-Aware Refinement via Test-Time Scaling for Camera-Conditioned Video Diffusion. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.25273)] · 🕹️`control`
 * **`CorrFlow`**, Self-Correcting Flow Matching. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2610.24750)] · 🧠`memory`
@@ -487,6 +519,7 @@ Venue labels show `arXiv YYMM` when a paper has no published venue recorded yet.
 * **`FlashDecoder`**, Real-Time Latent-to-Pixel Streaming Decoder with Transformers. **`CVPR 2026`** [[Paper](https://arxiv.org/abs/2607.14898)] · ⚡`realtime`
 * **`WanToFight`**, Real-Time Generative Game Engine for Multi-Player Combat Interaction. **`arXiv 2026.07`** [[Paper](https://arxiv.org/abs/2607.12592)] · 🌍`systems` ⚡`realtime`
 * **`Cycle-World`**, Mitigating Error Accumulation in Long-term Video World Models via Reverse-Prediction Cycle Consistency. **`ECCV 2026`** [[Paper](https://arxiv.org/abs/2607.11836)] · 🧠`memory`
+* **`VAR-Q`**, Tuning-free KV Cache Quantization for Visual Autoregressive Image and Video Generation. **`arXiv 2026.07`** [[Paper](https://arxiv.org/abs/2611.05380)] · ⚡`realtime`
 * Stateful Worlds, Stateless Elasticity: Exact-State Serving for Interactive World Models. **`arXiv 2026.07`** [[Paper](https://arxiv.org/abs/2607.10389)] · ⚡`realtime`
 * **`OPSD-V`**, On-Policy Self-Distillation for Post-Training Few-Step Autoregressive Video Generators. **`arXiv 2026.07`** [[Paper](https://arxiv.org/abs/2607.08766)] · ⚡`realtime`
 * **`SAGA`**, Stable Acceleration Guidance for Autoregressive Video Generation. **`arXiv 2026.07`** [[Paper](https://arxiv.org/abs/2607.08020)] · ⚡`realtime`
