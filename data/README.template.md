@@ -121,6 +121,7 @@ This list is deliberately narrow. For the wider field:
 - [Awesome-World-Models](https://github.com/leofan90/Awesome-World-Models) — world models for robotics, embodied AI, and autonomous driving.
 - [Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model) — world models with a strong autonomous-driving section.
 - [Awesome-LLM-Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics) — the template both lists descend from.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — robotics simulation tools, robot-learning datasets, and embodied world-model references.
 - [Awesome-Video-Diffusion](https://github.com/showlab/Awesome-Video-Diffusion) — video diffusion broadly, interactive or not.
 
 ## Citation
