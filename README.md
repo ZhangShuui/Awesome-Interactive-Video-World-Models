@@ -89,6 +89,133 @@ Venue labels show `arXiv YYMM` when a paper has no published venue recorded yet.
 ---
 
 <!-- BEGIN:LIST -->
+* **`Ithaca`**, Geometry-Aware 3D Memory for Revisiting Generated Worlds. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.06631)] · 🧠`memory`
+* **`MemCWM`**, Memory for Revisits in Code World Models. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.06486)] · 🧠`memory`
+* Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.06312)] · ⚡`realtime`
+* Diffusion-Based View Synthesis Revisited. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.06207)] · 🧠`memory`
+* Decodable, Not Transferable: Latent Actions Across Worlds. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.06101)] · 🕹️`control`
+* **`ABot-World-0.5`**, Reliable Physical Intelligence via Scaling. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.05986)] · 🌍`systems`
+* **`AnyFlow 2.0`**, Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.05524)] · ⚡`realtime`
+* **`Vidu S3`**, Real-Time Interaction, Editing, and Code-Driven Gaming. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.05429)] · ⚡`realtime`
+* **`InterPlay`**, Bridging Physical Simulation and Flexible Video Generation. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.05419)] · 🧠`memory`
+* **`Reflex`**, Serving Interactive World Models in Real Time. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.05223)] · ⚡`realtime`
+* **`AwakenWM`**, Scaling Video World Models by Eliciting Broad Visual Dynamics. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.05175)] · 🧠`memory`
+* Non-Equilibrium Steady State Flow Model. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.05097)] · 🧠`memory`
+* **`Seoul World Model 2`**, Agentic Simulation of a Real City from Ground to Sky. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.05086)] · 🕹️`control`
+* What to Cache for Consistent Autoregressive Video Generation. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.04959)] · ⚡`realtime` 🧠`memory`
+* **`WorldPrism`**, 3D Consistency for Video World Models via Bidirectional Cross-Space Verification. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.04777)] · 🧠`memory`
+* **`Nostos`**, Towards Place Permanence in Interactive World Generation. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.04759)] · 🧠`memory`
+* Native Autoregressive Few-step Video Diffusion Model. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.04334)] · ⚡`realtime`
+* **`SparkStreamer`**, A unified acceleration framework for streaming audio-visual generation. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.04263)] · ⚡`realtime`
+* **`Synchro`**, Learning a Unified Video World Model with View-Time Autoregression. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.04228)] · 🌍`systems`
+* **`DoomShift`**, How Much Adaptation Do World Models Need Under Domain Shift?. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.04225)] · 🕹️`control`
+* Fast and Adaptive Visual Memory for Video and World Models. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.04174)] · 🧠`memory`
+* **`DiffusionPOND`**, Scalable and Online Reinforcement Learning for Few-step Diffusion Models. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.03900)] · ⚡`realtime`
+* **`MotionCast`**, Motion Forecasting for Dynamic Memory in Real-Time World Models. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.03795)] · ⚡`realtime` 🧠`memory`
+* Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.03240)] · ⚡`realtime`
+* **`Vistral`**, Streaming Egocentric Video Generation Grounded in Exocentric 3D. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.03175)] · 🌍`systems` ⚡`realtime`
+* **`Wander-VAG`**, Unified Video-Action-Geometry World Modeling for Causal Panoramic Exploration. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.03099)] · 🌍`systems`
+* **`UnboundRun`**, Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.02942)] · 🌍`systems` ⚡`realtime` 🧠`memory`
+* **`LatentDuet`**, Streaming Autoregressive Video with Edge Generation and Cloud Corrections. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.02544)] · ⚡`realtime`
+* **`CohereWorld`**, Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.02452)] · 🧠`memory`
+* What if ...? Interventional Resimulation of Physical Interactions from Video. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.02444)] · 🕹️`control`
+* Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.02428)] · ⚡`realtime`
+* **`GOCS`**, Gradient Backpropagation of One Chunk is All You Need for Streaming Video Generation. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.01998)] · ⚡`realtime`
+* **`CounterStrike-25K`**, A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.01376)] · 🗂️`datasets`
+* Code World Models: Architectures, Capabilities, and Evaluation. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.01249)] · 📊`benchmarks`
+* **`Video-PiD`**, One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.01206)] · ⚡`realtime`
+* **`ARLIFT`**, Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.01190)] · ⚡`realtime` 🧠`memory`
+* **`FastCWM`**, Streaming Code World Models That Learn from Their Own Renders. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.01144)] · ⚡`realtime`
+* **`ProxyCam`**, Extreme-View Video Reshooting with Proxy Representation. **`arXiv 2026.12`** [[Paper](https://arxiv.org/abs/2612.00794)] · 🧠`memory`
+* **`EvoMA`**, Evolving Entity Memory Agent for Consistent Long Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2612.00098)] · 🧠`memory`
+* Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.41909)] · ⚡`realtime`
+* Reciprocal World Models: Mutual Refinement of Planning and Imagination. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.41827)] · 🕹️`control`
+* Anchor the Man, Move the Camera. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.41760)] · ⚡`realtime`
+* **`Ref-Renderer`**, Beyond Geometric Proxies for Appearance-Aware Video Worlds. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.41277)] · 🕹️`control`
+* Semantic Delta Tokens for Autoregressive Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.40891)] · ⚡`realtime`
+* **`SCAPE`**, Condition-Checked Story Graphs for Interactive Video World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.40523)] · ⚡`realtime`
+* **`StateStream`**, Agentic World-State Reasoning and Control for Interactive Long Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.40451)] · 🧠`memory`
+* Swerve, Don't Wait: In-Flight Action Response for Interactive World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.40351)] · ⚡`realtime`
+* **`Memento`**, Long-Horizon Reasoning in Video Generation by Writing States into Pixels. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.40215)] · 🧠`memory`
+* **`Pegas`**, Perceptually Guided Heuristics for Accelerating Diffusion-based Video Streaming. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.40169)] · ⚡`realtime`
+* **`MultiControl`**, A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.38893)] · 🧠`memory`
+* Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.38678)] · ⚡`realtime`
+* **`PAN 2`**, Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.38268)] · 🧠`memory`
+* Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.37541)] · ⚡`realtime`
+* Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.37479)] · ⚡`realtime`
+* **`MemoRenderer`**, Code-Driven Generative World Rendering with Geometry-Aligned Memory. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.37359)] · 🧠`memory`
+* **`FANE`**, Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.37049)] · 🧠`memory`
+* Revisit with Evidence: Agentic Video Generation with Spatial Memory. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.37026)] · 🧠`memory`
+* **`World-R0`**, A Unified Representation for World Modeling. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.37003)] · ⚡`realtime`
+* **`CamCanvas`**, Absolute Camera Placement in Video World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.36476)] · 🧠`memory`
+* **`ProxyVerse-15K`**, Scaling Editable 3D Proxies for Real Video through Harness Distillation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.36315)] · ⚡`realtime`
+* **`LongWM-Bench`**, Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.36088)] · 🧠`memory` 📊`benchmarks`
+* **`MaLiang`**, Painting Playable Game Worlds from Numbers. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.35782)] · ⚡`realtime`
+* **`IndoorMem`**, Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.35610)] · 🧠`memory`
+* **`VideoCoS`**, When Do Executable World States Help Video Reasoning and Generation?. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.35375)] · 🧠`memory`
+* **`ZenAttention`**, 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.35314)] · ⚡`realtime`
+* Hierarchy in Motion: Continuous Control of Discrete Autoregressive Video. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.35268)] · 🌍`systems`
+* Toward Social World Models: Emergent Stories and Playable Cinematic Worlds. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.35062)] · 🧠`memory`
+* **`AnyCam`**, Anything Can Represent Camera for Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.34944)] · ⚡`realtime`
+* **`LiveVAE`**, Causal Window Attention Makes Efficient Streaming Video VAE. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.34912)] · ⚡`realtime`
+* **`Agentic LongLive`**, Asynchronous Agentic Memory for Long Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.34907)] · 🧠`memory`
+* **`WorldInteract`**, Controllable Streaming Video Generation for Multi-Material Interactions. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.34730)] · 🕹️`control` ⚡`realtime`
+* **`ShowNow`**, Fine-Grained Speculative Streaming for Responsive World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.34693)] · 🌍`systems` ⚡`realtime`
+* **`ProxyGenBench`**, Benchmarking Proxy-Guided Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.34457)] · 📊`benchmarks`
+* **`SPARC`**, Geometry-Guided Attention Pruning for Long-Horizon Camera-Controlled Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.34064)] · 🧠`memory`
+* **`DeltaRAE`**, Derivative Tokenization for Long Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.33886)] · ⚡`realtime`
+* **`DuoWM`**, Integrating Dual 6-DoF Visual Flows into Action-Conditioned Drone World Model. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.33779)] · 🕹️`control`
+* **`GameWeaver`**, Joint Video-Camera Diffusion for Automated Game World-Model Data Production. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.33734)] · 🕹️`control`
+* **`VivaWorld`**, Long-Horizon Video World Model With Compositional 3D Priors. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.33591)] · 🧠`memory`
+* **`PlayRender`**, Streaming Neural Rendering for Interactive Worlds. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.38025)] · ⚡`realtime`
+* Analyzing and Improving FlowMap Distillation of Autoregressive Video Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.31164)] · ⚡`realtime`
+* **`AxE`**, Benchmarking Agent-Environment Generalization of Video World Models via Grounded Events. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.30120)] · 📊`benchmarks`
+* **`SWAM`**, State-aware World Action Model for Multi-Agent 3D Environments. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.30042)] · 🕹️`control`
+* **`HandiVid`**, A High-Quality Dataset for Hand-Driven Interactive Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.29693)] · 🗂️`datasets`
+* Mass Forcing: On-Policy Mass-Aware Distillation for Autoregressive Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.29618)] · ⚡`realtime`
+* Eidetic Code World Model. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.28878)] · 🧠`memory`
+* Plan Big, Paint Small: Semantic-Aware Computation Allocation for Efficient Autoregressive Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.28402)] · ⚡`realtime`
+* Beyond Visual Fidelity: Comparing Categorical and Continuous World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.27870)] · 🧠`memory`
+* **`Zing-1.0`**, A Playable World System Built on Controllable Rendering. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.27336)] · 🕹️`control`
+* **`PhysForce`**, Physics-aware Force Control for Interactive Video World Model. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.27164)] · 🧠`memory`
+* Hindsight Forcing: Learning Better History from the Future in Autoregressive Video Diffusion. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.27074)] · ⚡`realtime`
+* Choose What Returns: Object-Aware KV Memory for Selective Recall in Interactive Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.28137)] · 🧠`memory`
+* **`ENGRAM`**, Reliability-Weighted Latent Fusion and Occlusion-Aware Layered Readout for Video World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.28136)] · 🧠`memory`
+* **`SceneTether`**, Activity-Gated Value Anchoring for Long-Horizon Autoregressive Image Animation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.28134)] · 🧠`memory`
+* **`ScaleWorld`**, High-Resolution World Generation through Shared Prediction and Refinement. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.26615)] · ⚡`realtime`
+* **`Plan4D`**, Generative Plannable 4D Worlds. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.26516)] · 🧠`memory`
+* World Models Favor Learned Priors over Visual Evidence. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.26366)] · 🧠`memory`
+* Online Temporal Rotations for 2 Bit KV-Cache Quantization in Video Diffusion Transformers. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.26334)] · ⚡`realtime`
+* **`SpecWM`**, Turning Verification into Refinement for Streaming World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.26211)] · ⚡`realtime`
+* **`StreamEgo`**, Streaming Exocentric-to-Egocentric Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.26165)] · ⚡`realtime`
+* **`Streaming-AAA`**, Streaming AAA Game Video Generation at High Resolution, High Frame Rate, and Low Latency. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.26040)] · 🌍`systems` ⚡`realtime`
+* **`ContextRenderer`**, Dynamic-Context Video Generation for Interactive Game Worlds. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.25838)] · ⚡`realtime`
+* **`WorldRuler`**, Interactive World Modeling under Configurable Rules. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.24869)] · 🧠`memory`
+* **`StrideWorld`**, Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.24408)] · 🧠`memory` 📊`benchmarks`
+* Causal Dioramas: Controllable Video Generation, Revision and Editing via Intervention. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.28098)] · 🕹️`control`
+* **`Code World Model 2.0`**, Towards Infinite Controllable Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.22925)] · 🕹️`control`
+* Towards Data-Efficient, Real-Time World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.22497)] · ⚡`realtime`
+* Inertial Video World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.22314)] · 🌍`systems`
+* Every Camera Grows Up: Camera-Height Regression in Interactive Video World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.21782)] · 🧠`memory`
+* Reference Forcing: Long Video Generation with Region-Guided Drift Correction. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.21559)] · 🧠`memory`
+* **`LynnReal-Hand`**, Unlocking World Interaction with Hand Control. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.21479)] · 🌍`systems`
+* **`MovieRoll`**, A Systematic Framework for Rolling Out Long-Form Videos. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.21339)] · ⚡`realtime`
+* **`ScoutCache`**, Efficient Few-Step Autoregressive Video Diffusion via Conditional Readout and Selective Caching. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.21038)] · ⚡`realtime`
+* **`LiveView`**, Real-Time Camera-Controlled Re-filming of Streaming Videos. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.20461)] · 🌍`systems` ⚡`realtime`
+* The Flip Test: Video World Models Fail to Learn the World State. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.19822)] · ⚡`realtime`
+* **`GameWM`**, Toward Next-Generation Video Games with Interaction-Centric World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.19247)] · ⚡`realtime`
+* Back to Pixels: Lifting Latent Video Diffusion into Pixel Space. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.17336)] · 🕹️`control`
+* Spatial Foundry: A Multimodal Dataset for Spatial Intelligence. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.17318)] · 🗂️`datasets`
+* **`WorldDraft`**, If Code Builds the World, Can Video Models Just Render It?. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.16217)] · 🧠`memory`
+* **`CoCode-World`**, Shared 3D Proxy Representation for Multi-Player World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.15602)] · 🧠`memory`
+* **`Duo`**, A Reciprocal World Model for Full-Duplex Interaction. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.15131)] · ⚡`realtime`
+* **`OnlyAct`**, Extracting Action Representations from Foundation Models for World Models. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.14420)] · 🕹️`control`
+* **`TaoMate-R1`**, Temporal Role Specialization for Streaming Multi-Reference Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.14307)] · ⚡`realtime`
+* Few-Step Streaming Video Generation via Condition Shifting. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.14033)] · ⚡`realtime`
+* **`WanderBench`**, Can World Models Explore Dynamic Worlds from Video?. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.12557)] · 🕹️`control`
+* Semantically Aligned KV Cache Compression for Efficient Agentic Autoregressive Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.11452)] · ⚡`realtime`
+* **`WorldFoundry`**, Towards Unified Infrastructure for World Intelligence. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.10771)] · 🧠`memory`
+* Trajectory Forcing: Exploiting Diffusion Trajectories for Autoregressive Long Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.09096)] · ⚡`realtime`
 * **`MotionCore`**, A Latent Neural Simulator for Video Generation with Rigid-Body Dynamics. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.08904)] · 🕹️`control`
 * **`InstaGen`**, Group-Shared Importance Sampling for Fast Video Generation. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.08610)] · ⚡`realtime`
 * **`PlayGen2`**, Learning Real-Time Playable Worlds with Explicit 3D State. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.07867)] · 🌍`systems` ⚡`realtime`
@@ -111,6 +238,7 @@ Venue labels show `arXiv YYMM` when a paper has no published venue recorded yet.
 * When Does Latent Prediction Error Support Physical Surprise Claims in Video World Models?. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.01815)] · 🕹️`control`
 * **`dKV Forcing`**, Separating Generation and Memory Representations through a Differentiable KV Cache. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.01648)] · ⚡`realtime` 🧠`memory`
 * **`GSExplorer`**, Interactive World Generation with a Persistent 3D Gaussian World State. **`arXiv 2026.11`** [[Paper](https://arxiv.org/abs/2611.01543)] · 🧠`memory`
+* **`ReelCache`**, An Efficient KV Cache Compression and Management System for Multi-Round Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.09973)] · ⚡`realtime`
 * What Helps Denoising Can Hurt Memory: Rethinking History in Long Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.00937)] · 🧠`memory`
 * Wave Forcing: Towards Speed-of-Light Streaming Video Generation. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.00859)] · ⚡`realtime`
 * **`UniCaMo`**, Unified Camera and Motion Control for Video Diffusion Models. **`arXiv 2026.10`** [[Paper](https://arxiv.org/abs/2611.00810)] · 🕹️`control`
